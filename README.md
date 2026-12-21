@@ -27,7 +27,7 @@ Task mining maps how people work on their computers (screenshots, clicks, keystr
 | **Setup** | Backend database access, 3-18 months | Desktop agent install, 2-8 weeks |
 | **Blind spot** | What happens between system transactions | End-to-end process context |
 
-Process mining shows *where* the problem is. Task mining shows *why*.
+Process mining shows *where* the problem is. Task mining shows *how*.
 
 ## Commercial Tools
 
