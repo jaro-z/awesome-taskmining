@@ -48,6 +48,7 @@ Process mining shows *where* the problem is. Task mining shows *why*.
 - [Soroco](https://www.soroco.com/) - Work graph platform that maps how work gets done across teams.
 - [Kyp.ai](https://kyp.ai/) - Desktop activity intelligence platform.
 - [Scribe](https://scribe.com/optimize) - Browser-only passive workflow discovery, costs $50k+ per year
+- [Make Process Intelligence](https://www.make.com/blog/what-to-automate-next-introducing-make-process-intelligence) - Task mining and process mining from Make, powered by Celonis. Announced October 2026, waitlist only.
 
 ### Mid-Segment & SMBs
 
@@ -71,7 +72,7 @@ Process mining shows *where* the problem is. Task mining shows *why*.
 ## Articles and Guides
 
 - [IBM: What is Task Mining?](https://www.ibm.com/think/topics/task-mining) - Vendor-neutral overview.
-- [Gartner: Market Guide for Task Mining Tools (2025)](https://www.gartner.com/en/documents/6403875) - Market definition and vendor evaluation.
+- [Gartner: Market Guide for Task Mining Tools (2026)](https://www.gartner.com/doc/7837281) - Market definition and vendor evaluation.
 - [Gartner: Critical Capabilities for Process Intelligence Platforms (2026)](https://aris.com/resources/gartner-critical-capabilities-process-intelligence/) - Covers agent mining, observability, and closed-loop process improvement.
 
 ## Communities
