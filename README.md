@@ -47,7 +47,7 @@ Process mining shows *where* the problem is. Task mining shows *how*.
 - [Fluency](https://usefluency.com/) - Task mining and process capture for enterprise automation.
 - [Soroco](https://www.soroco.com/) - Work graph platform that maps how work gets done across teams.
 - [Kyp.ai](https://kyp.ai/) - Desktop activity intelligence platform.
-- [Scribe](https://scribe.com/optimize) - Browser-only passive workflow discovery, costs $50k+ per year
+- [Scribe Optimize](https://scribe.com/optimize) - Passive workflow discovery, costs $20k+ per year, based on reading the elements tree via a separate desktop agent and a browser extension.
 - [Make Process Intelligence](https://www.make.com/blog/what-to-automate-next-introducing-make-process-intelligence) - Task mining and process mining from Make, powered by Celonis. Announced October 2026, waitlist only.
 
 ### Mid-Segment & SMBs
